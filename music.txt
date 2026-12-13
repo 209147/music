@@ -1,0 +1,11 @@
+# 格式：歌曲名稱 | MP3 網址 | LRC 歌詞網址（可留空）
+JAREK．BLACK ICE | https://209147.github.io/music/Black%20Ice.mp3 | https://209147.github.io/music/Black%20Ice.lrc
+JAY．REDLINE | https://209147.github.io/music/Redline.mp3 | https://209147.github.io/music/Redline.lrc
+IAN．CATCH ME IF YOU CAN | https://209147.github.io/music/Catch%20Me%20If%20You%20Can.mp3 | https://209147.github.io/music/Catch%20Me%20If%20You%20Can.lrc
+RON．GRAVITY | https://209147.github.io/music/Gravity.mp3 | https://209147.github.io/music/Gravity.lrc
+NOEL．VELVET | https://209147.github.io/music/Velvet.mp3 | https://209147.github.io/music/Velvet.lrc
+歲嵐．逆光前行 | https://209147.github.io/music/003.mp3 | https://209147.github.io/music/003.lrc
+歲嵐．IN YOUR ORBIT | https://209147.github.io/music/IN_YOUR_ORBIT.mp3 | https://209147.github.io/music/IN_YOUR_ORBIT.lrc
+歲嵐．ON REPEAT | https://209147.github.io/music/ON%20REPEAT.mp3 | https://209147.github.io/music/ON%20REPEAT.lrc
+S0BER．AFTER DARK | https://209147.github.io/music/AFTER_DARK.mp3 | https://209147.github.io/music/AFTER_DARK.lrc
+澄安．心動不在條款內 | https://209147.github.io/music/%E5%BF%83%E5%8B%95%E4%B8%8D%E5%9C%A8%E6%A2%9D%E6%AC%BE%E5%85%A7.mp3 | https://209147.github.io/music/%E5%BF%83%E5%8B%95%E4%B8%8D%E5%9C%A8%E6%A2%9D%E6%AC%BE%E5%85%A7.lrc
